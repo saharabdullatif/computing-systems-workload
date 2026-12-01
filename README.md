@@ -1,80 +1,42 @@
-# \# Workload Performance Investigation
+# Workload Performance Investigation
 
-# 
+## About the Project
 
-# \## About the Project
+This project investigates how workload size affects the execution time of a Python program.
 
-# 
+## Requirements
 
-# This project investigates how workload size affects the execution time of a Python program.
+Python 3. No additional libraries are required.
 
-# 
+## How to Run
 
-# \## Requirements
+1. Download the workload_test.py file.
+2. Open Command Prompt in the folder containing the file.
+3. Run the following command:
 
-# 
+```cmd
+py workload_test.py
+```
 
-# Python 3. No additional libraries are required.
+## Experiment
 
-# 
+The program tests three workload sizes:
 
-# \## How to Run
+- 100,000 iterations
+- 1,000,000 iterations
+- 10,000,000 iterations
 
-# 
+Each workload is tested three times, and the average execution time is calculated.
 
-# 1\. Download the workload\_test.py file.
+## Testing Environment
 
-# 2\. Open Command Prompt in the folder containing the file.
+- Device: HP Laptop 15s-fq2xxx
+- Operating system: Windows 11 Pro
+- Processor: Intel Core i5-1135G7
+- RAM: 8 GB
+- Python version: 3.12.6
+- Environment: Local computer
 
-# 3\. Run the command:
+## AI Assistance
 
-# 
-
-# `py workload\_test.py`
-
-# 
-
-# \## Experiment
-
-# 
-
-# The program tests three workload sizes:
-
-# 
-
-# \- 100,000 iterations
-
-# \- 1,000,000 iterations
-
-# \- 10,000,000 iterations
-
-# 
-
-# Each workload is tested three times, and the average execution time is calculated.
-
-# 
-
-# \## Testing Environment
-
-# 
-
-# \- Device: HP Laptop 15s-fq2xxx
-
-# \- Operating system: Windows 11 Pro
-
-# \- Processor: Intel Core i5-1135G7
-
-# \- RAM: 8 GB
-
-# \- Python version: 3.12.6
-
-# \- Environment: Local computer
-
-# 
-
-# \## AI Assistance
-
-# 
-
-# I used ChatGPT to help write and understand the Python code. I tested the program and collected the results on my own laptop.
-
+I used ChatGPT to help write and understand the Python code. I tested the program and collected the results on my own laptop.
